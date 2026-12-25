@@ -28,20 +28,13 @@ collections:
           - label: Judul
             name: title
             widget: string
-
-          - label: Tagline
-            name: tagline
-            widget: string
-            required: false
-
           - label: Layout
             name: layout
             widget: hidden
             default: parts
-
-          - label: Isi Halaman
+          - label: Isi
             name: body
-            widget: richtext
+            widget: markdown
 
   # =======================================================
   # POSTS
