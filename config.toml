@@ -1,114 +1,93 @@
-baseURL     = "https://heyanugrah.com/"
-title       = "hey anugrah!"
+baseURL = "https://heyanugrah.com/"
+title = "hey anugrah!"
 description = "anugrah's digital garden"
 languageCode = "id-ID"
-rssLimit    = 20
-theme       = "anugrahtheme"
-
-copyright  = "This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+rssLimit = 20
+theme = "anugrahtheme"
+copyright = "This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
 
 [author]
-  name  = "Anugrah Ramadhan"
-  email = "dialog.anugrah@gmail.com"
+name = "Anugrah Ramadhan"
+email = "dialog.anugrah@gmail.com"
 
 [markup.goldmark.renderer]
-  unsafe = true
+unsafe = true
 
-# ===========================
-# MENUS
-# ===========================
-[[menu.main]]
-  name   = "Home"
-  url    = "/"
-  weight = 1
-
-[[menu.main]]
-  name   = "Kontak"
-  url    = "/kontak/"
-  weight = 2
-
-[[menu.main]]
-  name   = "Now"
-  url    = "/now/"
-  weight = 3
-
-[[menu.main]]
-  name   = "RSS"
-  url    = "/catatan/index.xml"
-  weight = 4
-
-# ===========================
-# URL & TAXONOMIES
-# ===========================
 [permalinks]
-  posts = "/catatan/:title/"
+posts = "/catatan/:title/"
 
 [taxonomies]
-  category = "categories"
-  tag      = "tags"
-  tagline  = "tagline"
-  image    = "image"
+category = "categories"
+tag = "tags"
+tagline = "tagline"
+image = "image"
 
-# ===============
-# MENU LANDING
-# ===============
-[menu]
+[[menu.main]]
+name = "Home"
+url = "/"
+weight = 1
 
-  [[menu.landing]]
-    name = "📄 Baca Catatan Terbaru"
-    url = "/catatan/substack/"
-    weight = 1
+[[menu.main]]
+name = "Kontak"
+url = "/kontak/"
+weight = 2
 
-  [[menu.landing]]
-    name = "📝 Lihat Semua Catatan"
-    url = "/catatan/"
-    weight = 2
+[[menu.main]]
+name = "Now"
+url = "/now/"
+weight = 3
 
-  [[menu.landing]]
-    name = "🛠️ Yang Aku Buat"
-    url = "/works/"
-    weight = 3
+[[menu.main]]
+name = "RSS"
+url = "/catatan/index.xml"
+weight = 4
 
-# ===============
-# MENU TULISAN FOR YOU
-# ===============
+[[menu.landing]]
+name = "📄 Baca Catatan Terbaru"
+url = "/catatan/catatan-akhir-tahun-2027/"
+weight = 1
 
-  [[menu.tulisan]]
-  name = "Setelah Membaca Setelah Boombox"
-  url = "/catatan/setelah-membaca-setelah-boombox/"
-  weight = 1
+[[menu.landing]]
+name = "📝 Lihat Semua Catatan"
+url = "/catatan/"
+weight = 2
 
-  [[menu.tulisan]]
-  name = "Aku bikin Fight Club"
-  url = "/catatan/aku-bikin-fight-club/"
-  weight = 2
+[[menu.landing]]
+name = "🛠️ Yang Aku Buat"
+url = "/works/"
+weight = 3
 
-  [[menu.tulisan]]
-  name = "40 Hari Meludah Kata"
-  url = "/catatan/40-hari-meludah-kata/"
-  weight = 3
+[[menu.tulisan]]
+name = "Setelah Membaca Setelah Boombox"
+url = "/catatan/setelah-membaca-setelah-boombox/"
+weight = 1
 
+[[menu.tulisan]]
+name = "Aku bikin Fight Club"
+url = "/catatan/aku-bikin-fight-club/"
+weight = 2
 
-# ===============
-# MENU RESENSI
-# ===============
+[[menu.tulisan]]
+name = "40 Hari Meludah Kata"
+url = "/catatan/40-hari-meludah-kata/"
+weight = 3
 
-  [[menu.resensi]]
-  name = "What I Talk About When I Talk About Running"
-  url = "/catatan/what-i-talk-about-when-i-talk-about-running/"
-  weight = 1
+[[menu.resensi]]
+name = "What I Talk About When I Talk About Running"
+url = "/catatan/what-i-talk-about-when-i-talk-about-running/"
+weight = 1
 
-  [[menu.resensi]]
-  name = "Flip da Skrip: Kumpulan Catatan Rap Nerd Selama Satu Dekade"
-  url = "/catatan/flip-da-skrip-kumpulan-catatan-rap-nerd-selama-satu-dekade/"
-  weight = 2
+[[menu.resensi]]
+name = "Flip da Skrip: Kumpulan Catatan Rap Nerd Selama Satu Dekade"
+url = "/catatan/flip-da-skrip-kumpulan-catatan-rap-nerd-selama-satu-dekade/"
+weight = 2
 
-  [[menu.resensi]]
-  name = "Saman : Ketika Wanita Di Atas Pria"
-  url = "/catatan/saman-ketika-wanita-di-atas-pria/"
-  weight = 3
+[[menu.resensi]]
+name = "Saman : Ketika Wanita Di Atas Pria"
+url = "/catatan/saman-ketika-wanita-di-atas-pria/"
+weight = 3
 
-  [[menu.resensi]]
-  name = "📋 Lihat Semua Resensi"
-  url = "/tags/resensi/"
-  weight = 4
+[[menu.resensi]]
+name = "📋 Lihat Semua Resensi"
+url = "/tags/resensi/"
+weight = 4
