@@ -19,6 +19,4 @@ Selain menulis di sini aku juga kadang menulis di caption **[instagram](https://
 
 Untuk menulis dan menyuburkan kebun digitalku ini, aku masih memaksa menggunakan **[Asus Zenbook 13](https://www.asus.com/laptops/for-home/zenbook/zenbook-13-ux325/)** yang sudah mulai ngadat.
 
-<!-- Sebagai lulusan STM Pembangunan Bandung jurusan Rekayasa Perangkat Lunak 2009, aku masih tetap mencoba menulis kode yang fokusnya membantu pekerjaan dan kehidupan pribadiku. Ini **[beberapa yang aku buat dan ku pakai](/codes/)**. -->
-
 > Halaman _now_ digagas oleh [Derek Sivers](https://sive.rs/nowff)
