@@ -4,7 +4,7 @@ tagline = "lebih baik dari 2026"
 date = "2026-12-25T14:01:00+07:00"
 image = ""
 tags = [ "diary" ]
-draft = true
+draft = false
 +++
 
 ini adalah ritual tahunan. setiap desember domain ini minta diperpanjang. aku bayar. aku masih perlu ruang digital ini untuk menandakan bahwa aku masih ada. masih nulis. masih bikin-bikin sesuatu.
@@ -17,7 +17,7 @@ anyway, desember lagi, udah tahun baru lagi, masih gini-gini aja, kata bimbim sl
 
 ok. seperti perasaan awal pada umumnya. menjelang tahun baru 2027 resolusi perbaikan sudah mengawang-awang di kepala ini. tentu tidak akan aku tulis di sini. aku percaya rencana yang terlalu di sharing-sharing-in bakal nge-jinx.
 
-ada beberapa hal yang jadi proyeksi target hidupku di tahun depan. di tahun 2026 ini aku berhasil survive dari diabetes bajingan. aku masih hidup dan lebih sehat dari tahun-tahun sebelumnya. terbukti dengan ngegym yang masih konsisten aku pertahankan selama tahun ini. dua sampai tiga kali seminggu, aku strength training. selang-seling dengan berlari. pagi ini aku berhasil menuntaskan 6.9 km berlari. semua data olahragaku bisa diakses di akun strava.
+ada beberapa hal yang jadi proyeksi target hidupku di tahun depan. di tahun 2026 ini aku berhasil survive dari diabetes bajingan. aku masih hidup dan lebih sehat dari tahun-tahun sebelumnya. terbukti dengan ngegym yang masih konsisten aku pertahankan selama tahun ini. dua sampai tiga kali seminggu, aku strength training. selang-seling dengan berlari. pagi ini aku berhasil menuntaskan 6.9 km berlari. semua data olahragaku bisa diakses di akun [strava](https://www.strava.com/athletes/377817211).
 
 ngomong-ngomong soal lari, perkembanganku membaik seiring waktu. aku mulai serius berlari di mei 2026 dan terus konsisten sampai saat ini. pace-ku semakin bagus. awalnya di pace 9, kini aku bisa pace 7 berkali-kali. seringnya aku berlari 5k, sesi long run kuambil 10k saja. semua latihan ini cukup bikin badanku kelelahan lumayan. tapi kelelahan ini berkurang juga seiring waktu. di mei setelah aku berlari 5k, lelahnya edan-edanan. sekarang mah lelahnya normal aja. yang pasti otak makin seger kalau sudah berlari.
 
@@ -27,7 +27,7 @@ kini aku sedang berusaha menamantkan buku geography of genius oleh eric weiner. 
 
 nulis-nulis gini juga sebenernya bukan bener-bener hal yang aku sukai sepertinya. tapi aku perlu menulis. ada pergeseran di POV-ku tentang baca dan nulis akhir-akhir ini. aku sekarang gak mandang baca dan nulis sebagai hobi lagi, aku menjadikannya itu sebuah "keharusan". untuk tetap kuat menjalani hidup di negara yang asoy geboy ini.
 
-beberapa hari kebelakang aku memetakan apa yang harus kulakukan di tahun depan supaya hidup lebih bermakna, supaya aku semangat menjalaninya. olahraga dan literasi jadi concern. tentu ada keluarga dan karir juga. pokoknya, 2027 akan jadi tahun yang lebih bermakna dari tahun ini, sama seperti tahun ini yang menurutku lebih bermakna dari tahun kemarin.
+beberapa hari kebelakang aku memetakan apa yang harus kulakukan di tahun depan supaya hidup lebih bermakna, supaya aku berenergi menjalaninya. olahraga dan literasi jadi concern. tentu ada keluarga dan karir juga. pokoknya, 2027 akan jadi tahun yang lebih bermakna dari tahun ini, sama seperti tahun ini yang menurutku lebih bermakna dari tahun kemarin.
 
 cukup 1% lebih baik kalau kata james clear.
 
