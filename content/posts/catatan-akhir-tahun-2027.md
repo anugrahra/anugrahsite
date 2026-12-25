@@ -1,6 +1,6 @@
 +++
-title = "catatan akhir tahun 2027"
-tagline = "lebih baik dari 2026"
+title = "catatan akhir tahun 2026"
+tagline = "lebih baik dari 2025"
 date = "2026-12-25T14:01:00+07:00"
 image = ""
 tags = [ "diary" ]
