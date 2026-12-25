@@ -13,6 +13,37 @@ public_folder: /media
 
 collections:
   # =======================================================
+  # NOW
+  # =======================================================
+
+  - name: pages
+    label: Halaman
+    files:
+      - name: now
+        label: Now
+        file: content/now.md
+        format: yaml-frontmatter
+        preview_path: /now/
+        fields:
+          - label: Judul
+            name: title
+            widget: string
+
+          - label: Tagline
+            name: tagline
+            widget: string
+            required: false
+
+          - label: Layout
+            name: layout
+            widget: hidden
+            default: parts
+
+          - label: Isi Halaman
+            name: body
+            widget: richtext
+
+  # =======================================================
   # POSTS
   # =======================================================
 
