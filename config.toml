@@ -44,7 +44,7 @@ weight = 4
 
 [[menu.landing]]
 name = "📄 Baca Catatan Terbaru"
-url = "/catatan/catatan-akhir-tahun-2027/"
+url = "/catatan/catatan-akhir-tahun-2026/"
 weight = 1
 
 [[menu.landing]]
