@@ -2,7 +2,7 @@
 title = "catatan akhir tahun 2026"
 tagline = "lebih baik dari 2025"
 date = "2026-12-25T14:01:00+07:00"
-image = ""
+image = "https://images.unsplash.com/photo-1689868848840-a2b1ec9799f1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 tags = [ "diary" ]
 draft = false
 +++
@@ -32,3 +32,5 @@ beberapa hari kebelakang aku memetakan apa yang harus kulakukan di tahun depan s
 cukup 1% lebih baik kalau kata james clear.
 
 oiya aku mau berterimakasih untuk dongker dan morfem. dua band ini jadi semacam soundtrack untukku dalam menjalani hidup, wabil khusus untuk album melankolia radikal dan EP binar wajah sebaya.
+
+<figure><img src="https://images.unsplash.com/photo-1689868848840-a2b1ec9799f1?q=80&amp;w=1170&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt=""><figcaption>Photo by <a href="https://unsplash.com/@sam_404?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Samy METHNANI</a> on <a href="https://unsplash.com/photos/a-piece-of-paper-with-writing-on-it-H1uyhgPlbxk?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></figcaption></figure>
